@@ -1,0 +1,60 @@
+setting,model,metric,mean,std,n_folds,n_seeds
+stratified_cv (all_11),RF,f1_unsafe,0.9850485367746827,0.0022669201972514274,5.0,
+stratified_cv (without_crime),RF,f1_unsafe,0.9774796773392124,0.0012716288156894371,5.0,
+stratified_cv (without_crime_id_coords),RF,f1_unsafe,0.9531581622544131,0.004956828024220012,5.0,
+place_group_cv (no_loc_code),RF,accuracy,0.9792240918803419,0.005795754771494169,5.0,
+place_group_cv (no_loc_code),RF,f1_unsafe,0.9792663740219117,0.0057777628480846594,5.0,
+place_group_cv (no_loc_code),XGBoost,accuracy,0.988490918803419,0.0023168606684614234,5.0,
+place_group_cv (no_loc_code),XGBoost,f1_unsafe,0.988470046234926,0.0025679068333458194,5.0,
+place_group_cv (no_loc_code),CatBoost,accuracy,0.9902911324786325,0.0029923471458239005,5.0,
+place_group_cv (no_loc_code),CatBoost,f1_unsafe,0.9902416413169883,0.0032391325110888206,5.0,
+state_group_cv (no_loc_code),RF,accuracy,0.9227337072649572,0.02793867797678353,5.0,
+state_group_cv (no_loc_code),RF,f1_unsafe,0.9205401581083397,0.019398871657615783,5.0,
+state_group_cv (no_loc_code),XGBoost,accuracy,0.9500560897435897,0.020683095158333394,5.0,
+state_group_cv (no_loc_code),XGBoost,f1_unsafe,0.9470961443082508,0.022347110386225992,5.0,
+state_group_cv (no_loc_code),CatBoost,accuracy,0.9614957264957266,0.01621016081223095,5.0,
+state_group_cv (no_loc_code),CatBoost,f1_unsafe,0.9594727872752827,0.02094024748302138,5.0,
+state_group_cv (no_id_coords),RF,accuracy,0.9243896901709402,0.019025498400230954,5.0,
+state_group_cv (no_id_coords),RF,f1_unsafe,0.9208485471834346,0.015361619430767455,5.0,
+state_group_cv (no_id_coords),XGBoost,accuracy,0.954432425213675,0.018470555754199335,5.0,
+state_group_cv (no_id_coords),XGBoost,f1_unsafe,0.9522465299573326,0.020130616290010925,5.0,
+state_group_cv (no_id_coords),CatBoost,accuracy,0.9610523504273505,0.016430322165759875,5.0,
+state_group_cv (no_id_coords),CatBoost,f1_unsafe,0.9587310492383552,0.02234214266027264,5.0,
+"chronological (train 2020-2021, test 2022)",DT,accuracy,0.8880288957688338,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",DT,f1_unsafe,0.8821292775665399,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",DT,auc,0.8879722892483298,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",RF,accuracy,0.9473684210526315,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",RF,f1_unsafe,0.9442318206670312,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",RF,auc,0.9878200617189159,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",SVM,accuracy,0.8333333333333334,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",SVM,f1_unsafe,0.7976190476190477,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",SVM,auc,0.9444203936817563,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",XGBoost,accuracy,0.9509803921568627,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",XGBoost,f1_unsafe,0.9467190128996074,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",XGBoost,auc,0.9947639071198419,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",LightGBM,accuracy,0.9589783281733746,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",LightGBM,f1_unsafe,0.9560165975103735,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",LightGBM,auc,0.9957838315669153,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",CatBoost,accuracy,0.9646542827657378,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",CatBoost,f1_unsafe,0.9619338705195888,0.0,1.0,
+"chronological (train 2020-2021, test 2022)",CatBoost,auc,0.9965321500536135,0.0,1.0,
+random_split_multi_seed,DT,accuracy,0.9765262252794497,0.0017089085910878845,,5.0
+random_split_multi_seed,DT,f1_unsafe,0.9767346889082598,0.0016138607828827768,,5.0
+random_split_multi_seed,RF,accuracy,0.9852106620808254,0.002572360327025192,,5.0
+random_split_multi_seed,RF,f1_unsafe,0.985326439724519,0.0027090505252315472,,5.0
+random_split_multi_seed,SVM,accuracy,0.9531384350816852,0.007780292807761751,,5.0
+random_split_multi_seed,SVM,f1_unsafe,0.9529167257873556,0.008741506600782985,,5.0
+random_split_multi_seed,XGBoost,accuracy,0.992347377472055,0.0014063136056574833,,5.0
+random_split_multi_seed,XGBoost,f1_unsafe,0.9924309910399425,0.0012472351598868797,,5.0
+random_split_multi_seed,LightGBM,accuracy,0.9918314703353396,0.0013595346776304731,,5.0
+random_split_multi_seed,LightGBM,f1_unsafe,0.9919124582633254,0.001213258280552722,,5.0
+random_split_multi_seed,CatBoost,accuracy,0.9937231298366294,0.0016816515232680837,,5.0
+random_split_multi_seed,CatBoost,f1_unsafe,0.9937853497063726,0.001646913886958529,,5.0
+baselines (main 80:20 split),majority_class,accuracy,0.49097162510748066,0.0,1.0,
+baselines (main 80:20 split),majority_class,f1_unsafe,0.0,0.0,1.0,
+baselines (main 80:20 split),oracle_rule (ceiling),accuracy,1.0,0.0,1.0,
+baselines (main 80:20 split),oracle_rule (ceiling),f1_unsafe,1.0,0.0,1.0,
+baselines (main 80:20 split),logreg_crime_only,accuracy,0.6865864144453998,0.0,1.0,
+baselines (main 80:20 split),logreg_crime_only,f1_unsafe,0.6781456953642384,0.0,1.0,
+baselines (main 80:20 split),logreg_5_rule_inputs,accuracy,0.8981083404987102,0.0,1.0,
+baselines (main 80:20 split),logreg_5_rule_inputs,f1_unsafe,0.8981521272024066,0.0,1.0,

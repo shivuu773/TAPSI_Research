@@ -1,0 +1,324 @@
+Location_ID,Location,City,State,Zone,Place_Type,Significance,Review_Rating
+L001,India Gate,Delhi,Delhi,Northern,War Memorial,Historical,4.6
+L002,Humayun's Tomb,Delhi,Delhi,Northern,Tomb,Historical,4.5
+L003,Akshardham Temple,Delhi,Delhi,Northern,Temple,Religious,4.6
+L004,Waste to Wonder Park,Delhi,Delhi,Northern,Theme Park,Environmental,4.1
+L005,Jantar Mantar,Delhi,Delhi,Northern,Observatory,Scientific,4.2
+L006,Chandni Chowk,Delhi,Delhi,Northern,Market,Market,4.2
+L007,Lotus Temple,Delhi,Delhi,Northern,Temple,Religious,4.5
+L008,Red Fort,Delhi,Delhi,Northern,Fort,Historical,4.5
+L009,Agrasen ki Baoli,Delhi,Delhi,Northern,Stepwell,Historical,4.2
+L010,Sunder Nursery,Delhi,Delhi,Northern,Park,Botanical,4.6
+L011,Garden of Five Senses,Delhi,Delhi,Northern,Park,Botanical,4.1
+L012,Lodhi Garden,Delhi,Delhi,Northern,Park,Botanical,4.5
+L013,National Gallery of Modern Art,Delhi,Delhi,Northern,Museum,Artistic,4.5
+L014,National Zoological Park,Delhi,Delhi,Northern,Zoo,Environmental,4.1
+L015,Qutub Minar,Delhi,Delhi,Northern,Monument,Historical,4.5
+L016,National Science Centre,Delhi,Delhi,Northern,Science,Scientific,4.4
+L017,Marine Drive,Mumbai,Maharashtra,Western,Promenade,Scenic,4.5
+L018,Gateway of India,Mumbai,Maharashtra,Western,Monument,Historical,4.6
+L019,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Mumbai,Maharashtra,Western,Museum,Historical,4.6
+L020,Sanjay Gandhi National Park,Mumbai,Maharashtra,Western,National Park,Wildlife,4.3
+L021,Siddhivinayak Temple,Mumbai,Maharashtra,Western,Temple,Religious,4.8
+L022,Mahalaxmi Temple,Mumbai,Maharashtra,Western,Temple,Religious,4.7
+L023,Haji Ali Dargah,Mumbai,Maharashtra,Western,Religious Shrine,Religious,4.4
+L024,Chowpatty Beach,Mumbai,Maharashtra,Western,Beach,Recreational,4.3
+L025,Essel World,Mumbai,Maharashtra,Western,Amusement Park,Recreational,4.3
+L026,Elephanta Caves,Mumbai,Maharashtra,Western,Monument,Historical,4.3
+L027,Imagicaa,Lonavala,Maharashtra,Western,Amusement Park,Recreational,1.4
+L028,Bangalore Palace,Bangalore,Karnataka,Southern,Palace,Historical,4.2
+L029,Lalbagh Botanical Garden,Bangalore,Karnataka,Southern,Botanical Garden,Nature,4.4
+L030,Cubbon Park,Bangalore,Karnataka,Southern,Park,Nature,4.4
+L031,Vidhana Soudha,Bangalore,Karnataka,Southern,Government Building,Architectural,4.6
+L032,ISKCON Temple Bangalore,Bangalore,Karnataka,Southern,Temple,Religious,4.6
+L033,Charminar,Hyderabad,Telangana,Southern,Landmark,Historical,4.5
+L034,Golconda Fort,Hyderabad,Telangana,Southern,Fort,Historical,4.4
+L035,Hussain Sagar Lake,Hyderabad,Telangana,Southern,Lake,Scenic,4.3
+L036,Ramoji Film City,Hyderabad,Telangana,Southern,Film Studio,Entertainment,4.4
+L037,Salar Jung Museum,Hyderabad,Telangana,Southern,Museum,Historical,4.4
+L038,Qutb Shahi Tombs,Hyderabad,Telangana,Southern,Tombs,Historical,4.4
+L039,Birla Mandir,Hyderabad,Telangana,Southern,Temple,Religious,4.7
+L040,Chowmahalla Palace,Hyderabad,Telangana,Southern,Palace,Historical,4.4
+L041,Nehru Zoological Park,Hyderabad,Telangana,Southern,Zoo,Wildlife,4.2
+L042,Lumbini Park,Hyderabad,Telangana,Southern,Park,Recreational,4.1
+L043,Victoria Memorial,Kolkata,West Bengal,Eastern,Museum,Historical,4.6
+L044,Howrah Bridge,Kolkata,West Bengal,Eastern,Bridge,Architectural,4.6
+L045,Indian Museum,Kolkata,West Bengal,Eastern,Museum,Historical,4.6
+L046,Dakshineswar Kali Temple,Kolkata,West Bengal,Eastern,Temple,Religious,4.7
+L047,Kalighat Kali Temple,Kolkata,West Bengal,Eastern,Temple,Religious,4.4
+L048,Eden Gardens,Kolkata,West Bengal,Eastern,Cricket Ground,Sports,4.1
+L049,Alipore Zoological Gardens,Kolkata,West Bengal,Eastern,Zoo,Wildlife,4.3
+L050,Science City Kolkata,Kolkata,West Bengal,Eastern,Science,Educational,4.4
+L051,Belur Math,Kolkata,West Bengal,Eastern,Site,Religious,4.7
+L052,Marble Palace,Kolkata,West Bengal,Eastern,Palace,Historical,4.4
+L053,Calangute Beach,Goa,Goa,Southern,Beach,Scenic,4.4
+L054,Basilica of Bom Jesus,Goa,Goa,Southern,Church,Historical,4.5
+L055,Fort Aguada,Goa,Goa,Southern,Fort,Historical,4.2
+L056,Dudhsagar Falls,Goa,Goa,Southern,Waterfall,Nature,4.6
+L057,Anjuna Beach,Goa,Goa,Southern,Beach,Scenic,4.4
+L058,Chapora Fort,Goa,Goa,Southern,Fort,Historical,4.2
+L059,Se Cathedral,Goa,Goa,Southern,Church,Historical,4.5
+L060,Baga Beach,Goa,Goa,Southern,Beach,Scenic,4.5
+L061,Arambol Beach,Goa,Goa,Southern,Beach,Scenic,4.6
+L062,Palolem Beach,Goa,Goa,Southern,Beach,Scenic,4.6
+L063,Colva Beach,Goa,Goa,Southern,Beach,Scenic,4.3
+L064,Miramar Beach,Goa,Goa,Southern,Beach,Scenic,4.2
+L065,Aguada Beach,Goa,Goa,Southern,Beach,Scenic,4.5
+L066,Dr. Salim Ali Bird Santuary,Goa,Goa,Southern,Bird Sanctuary,Wildlife,3.9
+L067,Sabarmati Ashram,Ahmedabad,Gujarat,Western,Historical,Historical,4.6
+L068,Dwarkadhish Temple,Dwarka,Gujarat,Western,Temple,Religious,4.7
+L069,Gir National Park,Junagadh,Gujarat,Western,National Park,Wildlife,4.5
+L070,White Desert,Bhuj,Gujarat,Western,Site,Nature,4.6
+L071,Laxmi Vilas Palace,Vadodara,Gujarat,Western,Palace,Historical,4.4
+L072,Somnath Temple,Somnath,Gujarat,Western,Temple,Religious,4.8
+L073,Rann Utsav,Rann of Kutch,Gujarat,Western,Cultural,Cultural,4.9
+L074,Statue of Unity,Kevadia,Gujarat,Western,Monument,Historical,4.6
+L075,Dandi Kutir,Gandhinagar,Gujarat,Western,Museum,Historical,4.5
+L076,Sabarmati Riverfront,Ahmedabad,Gujarat,Western,Urban Development Project,Recreational,4.6
+L077,Manek Chowk,Ahmedabad,Gujarat,Western,Market,Food,4.4
+L078,Kankaria Lake,Ahmedabad,Gujarat,Western,Lake,Recreational,4.5
+L079,Science City,Ahmedabad,Gujarat,Western,Science,Educational,4.4
+L080,Hawa Mahal,Jaipur,Rajasthan,Northern,Palace,Architectural,4.4
+L081,City Palace,Udaipur,Rajasthan,Northern,Palace,Historical,4.4
+L082,Jaisalmer Fort,Jaisalmer,Rajasthan,Northern,Fort,Historical,4.4
+L083,Ranthambore National Park,Sawai Madhopur,Rajasthan,Northern,Wildlife Sanctuary,Wildlife,4.6
+L084,Pushkar Lake,Pushkar,Rajasthan,Northern,Temple,Religious,4.4
+L085,Ajmer Sharif Dargah,Ajmer,Rajasthan,Northern,Shrine,Religious,4.6
+L086,Mehrangarh Fort,Jodhpur,Rajasthan,Northern,Fort,Historical,4.6
+L087,Chittorgarh Fort,Chittorgarh,Rajasthan,Northern,Fort,Historical,4.6
+L088,Dilwara Temples,Mount Abu,Rajasthan,Northern,Temple,Religious,4.6
+L089,Junagarh Fort,Bikaner,Rajasthan,Northern,Fort,Historical,4.5
+L090,Amber Fort,Jaipur,Rajasthan,Northern,Fort,Historical,4.6
+L091,Jaigarh Fort,Jaipur,Rajasthan,Northern,Fort,Historical,4.5
+L092,Lake Pichola,Udaipur,Rajasthan,Northern,Lake,Nature,4.6
+L093,Golden Temple (Harmandir Sahib),Amritsar,Punjab,Northern,Religious Site,Spiritual,4.9
+L094,Jallianwala Bagh,Amritsar,Punjab,Northern,Memorial,Historical,4.8
+L095,Wagah Border,Amritsar,Punjab,Northern,Border Crossing,Cultural,4.8
+L096,Rock Garden,Chandigarh,Punjab,Northern,Sculpture Garden,Artistic,4.5
+L097,Alappuzha Beach,Alappuzha,Kerala,Southern,Beach,Recreational,4.5
+L098,Munnar Tea Gardens,Munnar,Kerala,Southern,Scenic Area,Nature,4.3
+L099,Fort Kochi,Kochi,Kerala,Southern,Site,Historical,4.4
+L100,Padmanabhaswamy Temple,Thiruvananthapuram,Kerala,Southern,Temple,Religious,4.7
+L101,Kozhikode Beach,Kozhikode,Kerala,Southern,Beach,Recreational,3.9
+L102,Wayanad Wildlife Sanctuary,Wayanad,Kerala,Southern,Wildlife Sanctuary,Wildlife,4.5
+L103,Periyar National Park,Thekkady,Kerala,Southern,National Park,Wildlife,4.3
+L104,Kumarakom Bird Sanctuary,Kumarakom,Kerala,Southern,Bird Sanctuary,Wildlife,3.8
+L105,Varkala Beach,Varkala,Kerala,Southern,Beach,Recreational,4.6
+L106,Bekal Fort,Bekal,Kerala,Southern,Fort,Historical,4.5
+L107,Kovalam Beach,Kovalam,Kerala,Southern,Beach,Recreational,4.4
+L108,St. Angelo Fort,Kannur,Kerala,Southern,Fort,Historical,4.4
+L109,Seethargundu Viewpoint,Nelliyampathy,Kerala,Southern,Viewpoint,Nature,4.5
+L110,Kerala Folklore Museum,Kochi,Kerala,Southern,Cultural,Cultural,4.4
+L111,Wonderla Amusement Park,Kochi,Kerala,Southern,Amusement Park,Entertainment,4.6
+L112,Mysore Palace,Mysore,Karnataka,Southern,Palace,Historical,4.6
+L113,Hampi Archaeological Ruins,Hampi,Karnataka,Southern,Site,Historical,4.7
+L114,Abbey Falls,Coorg,Karnataka,Southern,Waterfall,Nature,4.1
+L115,Om Beach,Gokarna,Karnataka,Southern,Beach,Nature,4.5
+L116,Mullayanagiri,Chikmagalur,Karnataka,Southern,Mountain Peak,Nature,4.5
+L117,Badami Cave Temples,Badami,Karnataka,Southern,Cave,Religious,4.6
+L118,Jog Falls,Shivamogga,Karnataka,Southern,Waterfall,Nature,4.6
+L119,Panambur Beach,Mangalore,Karnataka,Southern,Beach,Recreational,4.5
+L120,Murudeshwar Temple,Murudeshwar,Karnataka,Southern,Temple,Religious,4.7
+L121,Gol Gumbaz,Bijapur,Karnataka,Southern,Mausoleum,Historical,4.5
+L122,Bandipur National Park,Bandipur,Karnataka,Southern,National Park,Wildlife,4.4
+L123,Halebidu Hoysaleswara Temple,Halebidu,Karnataka,Southern,Temple,Religious,4.7
+L124,Shaniwar Wada,Pune,Maharashtra,Western,Fort,Historical,4.4
+L125,Ajanta Caves,Aurangabad,Maharashtra,Western,Cave,Historical,4.6
+L126,Sula Vineyards,Nashik,Maharashtra,Western,Vineyard,Recreational,4.1
+L127,Sai Baba Temple,Shirdi,Maharashtra,Western,Temple,Religious,4.7
+L128,Alibaug Beach,Alibaug,Maharashtra,Western,Beach,Recreational,4.2
+L129,Ganapatipule Temple,Ratnagiri,Maharashtra,Western,Temple,Religious,4.7
+L130,Deekshabhoomi,Nagpur,Maharashtra,Western,Monument,Religious,4.5
+L131,Mahalakshmi Temple,Kolhapur,Maharashtra,Western,Temple,Religious,4.8
+L132,Karla Caves,Lonavala,Maharashtra,Western,Cave,Historical,4.4
+L133,Tarkarli Beach,Tarkarli,Maharashtra,Western,Beach,Recreational,4.6
+L134,Kaas Plateau,Satara,Maharashtra,Western,Valley,Nature,4.4
+L135,Echo Point,Matheran,Maharashtra,Western,Viewpoint,Nature,4.4
+L136,Ellora Caves,Ajanta,Maharashtra,Western,Cave,Historical,4.7
+L137,Khajuraho Group of Monuments,Khajuraho,Madhya Pradesh,Central,Temples,Cultural,4.7
+L138,Sanchi Stupa,Bhopal,Madhya Pradesh,Central,Monument,Historical,4.7
+L139,Rajwada Palace,Indore,Madhya Pradesh,Central,Palace,Historical,4.4
+L140,Gwalior Fort,Gwalior,Madhya Pradesh,Central,Fort,Historical,4.5
+L141,Mahakaleshwar Jyotirlinga,Ujjain,Madhya Pradesh,Central,Temple,Religious,4.8
+L142,Dhuandhar Falls,Jabalpur,Madhya Pradesh,Central,Waterfall,Nature,4.5
+L143,Bee Falls,Pachmarhi,Madhya Pradesh,Central,Waterfall,Nature,4.6
+L144,Kanha National Park,Kanha,Madhya Pradesh,Central,Wildlife Sanctuary,Wildlife,4.5
+L145,Bandhavgarh National Park,Bandhavgarh,Madhya Pradesh,Central,National Park,Wildlife,4.5
+L146,Orchha Fort,Orchha,Madhya Pradesh,Central,Fort,Historical,4.8
+L147,Jahaz Mahal,Mandu,Madhya Pradesh,Central,Site,Historical,3.9
+L148,Bhimbetka Rock Shelters,Bhimbetka,Madhya Pradesh,Central,Prehistoric Site,Archaeological,4.6
+L149,Narmada Udgam Temple,Amarkantak,Madhya Pradesh,Central,Temple,Religious,4.4
+L150,Chitrakoot Falls,Chitrakoot,Madhya Pradesh,Central,Waterfall,Nature,4.4
+L151,The Ridge,Shimla,Himachal Pradesh,Northern,Scenic Point,Recreational,4.7
+L152,Solang Valley,Manali,Himachal Pradesh,Northern,Valley,Adventure,4.1
+L153,Dalai Lama Temple,dalhousie,Himachal Pradesh,Northern,Temple,Religious,4.7
+L154,Khajjiar Lake,Dalhousie,Himachal Pradesh,Northern,Lake,Nature,4.5
+L155,Key Monastery,Spiti Valley,Himachal Pradesh,Northern,Monastery,Religious,4.8
+L156,Great Himalayan National Park,Kullu,Himachal Pradesh,Northern,National Park,Wildlife,4.5
+L157,Chamera Lake,Chamba,Himachal Pradesh,Northern,Lake,Recreational,4.4
+L158,Sangla Valley,Kinnaur,Himachal Pradesh,Northern,Valley,Nature,4.5
+L159,Kangra Fort,Kangra,Himachal Pradesh,Northern,Fort,Historical,4.4
+L160,Tea Gardens,Palampur,Himachal Pradesh,Northern,Tea Plantation,Agricultural,4.6
+L161,Prashar Lake,Mandi,Himachal Pradesh,Northern,Lake,Nature,4.6
+L162,Paragliding Site,Bir Billing,Himachal Pradesh,Northern,Adventure Sport,Adventure,4.8
+L163,Triund Trek,McLeod Ganj,Himachal Pradesh,Northern,Trekking,Adventure,4.8
+L164,Manikaran Sahib,Manikaran,Himachal Pradesh,Northern,Gurudwara,Religious,4.6
+L165,Hatu Peak,Narkanda,Himachal Pradesh,Northern,Viewpoint,Nature,4.5
+L166,Barot Valley,Barot,Himachal Pradesh,Northern,Valley,Nature,4.7
+L167,Serolsar Lake,Shoja,Himachal Pradesh,Northern,Lake,Nature,4.4
+L168,Kufri Fun World,Kufri,Himachal Pradesh,Northern,Ski Resort,Recreational,3.8
+L169,Naini Lake,Nainital,Uttarakhand,Northern,Lake,Nature,4.2
+L170,Laxman Jhula,Rishikesh,Uttarakhand,Northern,Suspension Bridge,Cultural,4.4
+L171,Har Ki Pauri,Haridwar,Uttarakhand,Northern,Ghat,Religious,4.5
+L172,Robber's Cave,Dehradun,Uttarakhand,Northern,Cave,Nature,4.5
+L173,Kempty Falls,Mussoorie,Uttarakhand,Northern,Waterfall,Nature,4.2
+L174,Auli Ski Resort,Auli,Uttarakhand,Northern,Ski Resort,Adventure,4.5
+L175,Badrinath Temple,Badrinath,Uttarakhand,Northern,Temple,Religious,4.8
+L176,Binsar Wildlife Sanctuary,Almora,Uttarakhand,Northern,Wildlife Sanctuary,Wildlife,4.3
+L177,Chaubatia Gardens,Ranikhet,Uttarakhand,Northern,Orchard,Recreational,4.0
+L178,Jim Corbett National Park,Jim Corbett,Uttarakhand,Northern,National Park,Wildlife,4.4
+L179,Gangotri Temple,Uttarkashi,Uttarakhand,Northern,Temple,Religious,4.8
+L180,Tungnath Temple,Chopta,Uttarakhand,Northern,Temple,Religious,4.8
+L181,Valley of Flowers,Joshimath,Uttarakhand,Northern,National Park,Nature,4.7
+L182,Taj Mahal,Agra,Uttar Pradesh,Central,Mausoleum,Historical,4.6
+L183,Kashi Vishwanath Temple,Varanasi,Uttar Pradesh,Central,Temple,Religious,4.7
+L184,Bara Imambara,Lucknow,Uttar Pradesh,Central,Monument,Historical,4.4
+L185,Krishna Janmabhoomi,Mathura,Uttar Pradesh,Central,Temple,Religious,4.7
+L186,Ram Janmabhoomi,Ayodhya,Uttar Pradesh,Central,Religious Site,Religious,4.8
+L187,Banke Bihari Temple,Vrindavan,Uttar Pradesh,Central,Temple,Religious,4.8
+L188,Triveni Sangam,Allahabad,Uttar Pradesh,Central,Confluence,Religious,4.5
+L189,Jhansi Fort,Jhansi,Uttar Pradesh,Central,Fort,Historical,4.4
+L190,Dhamek Stupa,Sarnath,Uttar Pradesh,Central,Monument,Historical,4.6
+L191,Buland Darwaza,Fatehpur Sikri,Uttar Pradesh,Central,Monument,Historical,4.4
+L192,Okhla Bird Sanctuary,Noida,Uttar Pradesh,Central,Bird Sanctuary,Wildlife,4.3
+L193,Aligarh Fort,Aligarh,Uttar Pradesh,Central,Fort,Historical,4.1
+L194,Augarnath Temple,Meerut,Uttar Pradesh,Central,Temple,Religious,4.8
+L195,Allen Forest Zoo,Kanpur,Uttar Pradesh,Central,Zoo,Wildlife,4.2
+L196,Dal Lake,Srinagar,Jammu and Kashmir,Northern,Lake,Nature,4.6
+L197,Pangong Tso,Leh,Ladakh,Northern,Lake,Nature,4.9
+L198,Betaab Valley,Pahalgam,Jammu and Kashmir,Northern,Valley,Nature,4.6
+L199,Vaishno Devi,Jammu,Jammu and Kashmir,Northern,Temple,Religious,4.7
+L200,Patnitop Height,Udhampur,Jammu and Kashmir,Northern,Hill,Recreational,4.1
+L201,Amarnath Cave,Anantnag,Jammu and Kashmir,Northern,Temple,Religious,4.5
+L202,Thiksey Monastery,Leh,Ladakh,Northern,Monastery,Religious,4.7
+L203,Nubra Valley,Nubra Valley,Ladakh,Northern,Valley,Nature,4.5
+L204,Kargil War Memorial,Kargil,Ladakh,Northern,War Memorial,Historical,4.8
+L205,Diskit Monastery,Diskit,Ladakh,Northern,Monastery,Religious,4.7
+L206,Kishtwar National Park,Kishtwar,Jammu and Kashmir,Northern,National Park,Wildlife,4.3
+L207,Hemis National Park,Hemis,Ladakh,Northern,National Park,Wildlife,4.4
+L208,Dras War Memorial,Dras,Ladakh,Northern,War Memorial,Historical,4.8
+L209,Magnetic Hill,Leh,Ladakh,Northern,Gravity Hill,Nature,3.7
+L210,Khardung La Pass,Leh,Ladakh,Northern,Hill,Adventure,4.5
+L211,Prem Mandir,Vrindavan,Uttar Pradesh,Central,Temple,Religious,4.8
+L212,Kirti Mandir,Porbandar,Uttar Pradesh,Central,Memorial,Historical,4.8
+L213,Nand Gaon,Mathura,Uttar Pradesh,Central,Village,Cultural,4.1
+L214,Barsana Mandir,Mathura,Uttar Pradesh,Central,Temple,Religious,4.8
+L215,Tiger Hill,Darjeeling,West Bengal,Eastern,Sunrise Point,Nature,4.5
+L216,Jaldapara National Park,Siliguri,West Bengal,Eastern,Wildlife Sanctuary,Wildlife,4.4
+L217,Sundarbans National Park,Sundarbans,West Bengal,Eastern,National Park,Wildlife,4.4
+L218,Digha Beach,Digha,West Bengal,Eastern,Beach,Recreational,4.5
+L219,Hazarduari Palace,Murshidabad,West Bengal,Eastern,Palace,Historical,4.5
+L220,Kankalitala Temple,Bolpur,West Bengal,Eastern,Temple,Religious,4.7
+L221,Hangseswari Temple,Hooghly,West Bengal,Eastern,Temple,Architectural,4.6
+L222,Gorumara National Park,Jalpaiguri,West Bengal,Eastern,National Park,Wildlife,4.4
+L223,Cooch Behar Palace,Cooch Behar,West Bengal,Eastern,Palace,Historical,4.5
+L224,Ayodhya Hills,Purulia,West Bengal,Eastern,Hill,Nature,4.5
+L225,Jagannath Temple,Puri,Odisha,Eastern,Temple,Religious,4.7
+L226,Sun Temple,Konark,Odisha,Eastern,Temple,Historical,4.7
+L227,Lingaraj Temple,Bhubaneswar,Odisha,Eastern,Temple,Religious,4.6
+L228,Khandadhar Waterfall,Rourkela,Odisha,Eastern,Waterfall,Nature,4.5
+L229,Barabati Fort,Cuttack,Odisha,Eastern,Fort,Historical,4.5
+L230,Hirakud Dam,Sambalpur,Odisha,Eastern,Dam,Engineering Marvel,4.5
+L231,Chilika Lake,Chilika,Odisha,Eastern,Lake,Nature,3.9
+L232,Tara Tarini Temple,Berhampur,Odisha,Eastern,Temple,Religious,4.6
+L233,Badaghagara Waterfall,Keonjhar,Odisha,Eastern,Waterfall,Nature,4.3
+L234,Chandipur Beach,Balasore,Odisha,Eastern,Beach,Recreational,4.2
+L235,Sanaghagara Waterfall,Kendujhar,Odisha,Eastern,Waterfall,Nature,4.4
+L236,Marina Beach,Chennai,Tamil Nadu,Southern,Beach,Recreational,3.9
+L237,Meenakshi Amman Temple,Madurai,Tamil Nadu,Southern,Temple,Religious,4.7
+L238,Ramanathaswamy Temple,Rameswaram,Tamil Nadu,Southern,Temple,Religious,4.6
+L239,Vivekananda Rock Memorial,Kanyakumari,Tamil Nadu,Southern,Memorial,Historical,4.6
+L240,Ooty Lake,Ooty,Tamil Nadu,Southern,Lake,Recreational,4.1
+L241,Marudamalai Temple,Coimbatore,Tamil Nadu,Southern,Temple,Religious,4.7
+L242,Kodaikanal Lake,Kodaikanal,Tamil Nadu,Southern,Lake,Recreational,3.9
+L243,Brihadeeswarar Temple,Thanjavur,Tamil Nadu,Southern,Temple,Religious,4.8
+L244,Shore Temple,Mahabalipuram,Tamil Nadu,Southern,Temple,Historical,4.6
+L245,Yercaud Lake,Yercaud,Tamil Nadu,Southern,Lake,Recreational,4.2
+L246,Nellaiappar Temple,Tirunelveli,Tamil Nadu,Southern,Temple,Religious,4.6
+L247,Nataraja Temple,Chidambaram,Tamil Nadu,Southern,Temple,Religious,4.7
+L248,Kanaka Durga Temple,Vijayawada,Andhra Pradesh,Southern,Temple,Religious,4.7
+L249,Rishikonda Beach,Visakhapatnam,Andhra Pradesh,Southern,Beach,Recreational,4.5
+L250,Mallikarjuna Swamy Temple,Srisailam,Andhra Pradesh,Southern,Temple,Religious,4.7
+L251,Papikondalu,Rajahmundry,Andhra Pradesh,Southern,Hill,Nature,4.3
+L252,Lepakshi,Anantapur,Andhra Pradesh,Southern,Site,Historical,4.6
+L253,Belum Caves,Kurnool,Andhra Pradesh,Southern,Cave,Natural Wonder,4.4
+L254,Amaravathi Temple,Amravati,Andhra Pradesh,Southern,Temple,Religious,4.7
+L255,Uppalapadu Bird Sanctuary,Guntur,Andhra Pradesh,Southern,Bird Sanctuary,Wildlife,4.4
+L256,Gandikota Fort,Kadapa,Andhra Pradesh,Southern,Fort,Historical,4.5
+L257,Prasanthi Nilayam,Puttaparthi,Andhra Pradesh,Southern,Spiritual Center,Religious,4.7
+L258,Simhachalam Temple,Vizianagaram,Andhra Pradesh,Southern,Temple,Religious,4.7
+L259,Kailasagiri,Visakhapatnam,Andhra Pradesh,Southern,Hill,Recreational,4.5
+L260,Submarine Museum,Visakhapatnam,Andhra Pradesh,Southern,Museum,Historical,4.6
+L261,Borra Caves,Visakhapatnam,Andhra Pradesh,Southern,Cave,Natural Wonder,4.5
+L262,War Memorial,Visakhapatnam,Andhra Pradesh,Southern,War Memorial,Historical,4.6
+L263,Indira Gandhi Zoological Park,Visakhapatnam,Andhra Pradesh,Southern,Zoo,Wildlife,4.1
+L264,Matsyadarshini Aquarium,Visakhapatnam,Andhra Pradesh,Southern,Aquarium,Recreational,3.8
+L265,Visakha Museum,Visakhapatnam,Andhra Pradesh,Southern,Museum,Cultural,4.3
+L266,Nathula Pass,Gangtok,Sikkim,Eastern,Hill,Historical,4.3
+L267,Pemayangtse Monastery,Pelling,Sikkim,Eastern,Monastery,Religious,4.6
+L268,Char Dham,Namchi,Sikkim,Eastern,Religious Complex,Religious,4.7
+L269,Rumtek Monastery,Gangtok,Sikkim,Eastern,Monastery,Religious,4.6
+L270,Buddha Park,Ravangla,Sikkim,Eastern,Park,Cultural,4.8
+L271,Baba Harbhajan Singh Temple,Gangtok,Sikkim,Eastern,Temple,Religious,4.7
+L272,Tsomgo Lake,Gangtok,Sikkim,Eastern,Lake,Nature,4.5
+L273,Kamakhya Temple,Guwahati,Assam,North Eastern,Temple,Religious,4.6
+L274,Kaziranga National Park,Kaziranga,Assam,North Eastern,National Park,Wildlife,4.5
+L275,Umananda Island,Guwahati,Assam,North Eastern,Island,Nature,4.1
+L276,Sivasagar Sivadol,Sivasagar,Assam,North Eastern,Temple,Historical,4.7
+L277,Majuli Island,Majuli,Assam,North Eastern,River Island,Cultural,4.7
+L278,Manas National Park,Manas,Assam,North Eastern,National Park,Wildlife,4.6
+L279,Hayagriva Madhava Temple,Hajo,Assam,North Eastern,Temple,Religious,4.5
+L280,Pobitora Wildlife Sanctuary,Guwahati,Assam,North Eastern,Wildlife Sanctuary,Wildlife,4.4
+L281,Tawang Monastery,Tawang,Arunachal Pradesh,North Eastern,Monastery,Religious,4.7
+L282,Ujjayanta Palace,Agartala,Tripura,North Eastern,Palace,Historical,4.5
+L283,Dumboor Lake,Dumboor,Tripura,North Eastern,Lake,Nature,4.5
+L284,Unakoti Rock Carvings,Unakoti,Tripura,North Eastern,Rock Carvings,Historical,4.5
+L285,Chitrakote Falls,Bastar,Chhattisgarh,Central,Waterfall,Nature,4.6
+L286,Dzükou Valley,Dzükou Valley,Nagaland,North Eastern,Valley,Trekking,4.7
+L287,Promenade Beach,Puducherry,Puducherry,Southern,Beach,Recreational,4.5
+L288,Auroville,Auroville,Puducherry,Southern,Township,Cultural,4.1
+L289,Paradise Beach,Puducherry,Puducherry,Southern,Beach,Recreational,4.5
+L290,Cellular Jail,Port Blair,Andaman and Nicobar Islands,Southern,Landmark,Historical,4.7
+L291,Radhanagar Beach,Havelock Island,Andaman and Nicobar Islands,Southern,Beach,Nature,4.8
+L292,Bharatpur Beach,Neil Island,Andaman and Nicobar Islands,Southern,Beach,Nature,4.5
+L293,Limestone Caves,Baratang Island,Andaman and Nicobar Islands,Southern,Natural Feature,Nature,4.4
+L294,Naida Caves,Diu,Dadra and Nagar Haveli and Daman and Diu,Western,Cave,Nature,4.5
+L295,Diu Fort,Diu,Dadra and Nagar Haveli and Daman and Diu,Western,Fort,Historical,4.6
+L296,Baba Baidyanath Temple,Deoghar,Jharkhand,Eastern,Temple,Religious,4.7
+L297,Pahari Mandir,Ranchi,Jharkhand,Eastern,Temple,Religious,4.6
+L298,Mahabodhi Temple,Bodh Gaya,Bihar,Eastern,Temple,Religious,4.7
+L299,Sanjay Gandhi Biological Park,Patna,Bihar,Eastern,Zoo,Wildlife,4.3
+L300,Takhat Shri Harimandir Ji Patna Sahib,Patna,Bihar,Eastern,Gurudwara,Religious,4.7
+L301,Budhha Smriti Park,Patna,Bihar,Eastern,Park,Cultural,4.4
+L302,Kingdom of Dreams,Gurugram,Haryana,Northern,Entertainment,Entertainment,4.4
+L303,Ambience Mall,Gurugram,Haryana,Northern,Mall,Shopping,4.6
+L304,DLF CyberHub,Gurugram,Haryana,Northern,Commercial Complex,Entertainment,4.7
+L305,Gurudwara Bangla Sahib,New Delhi,Delhi,Northern,Gurudwara,Religious,4.8
+L306,Kedarnath,Kedarnath,Uttarakhand,Northern,Temple,Religious,4.8
+L307,DLF Mall of India,Noida,Uttar Pradesh,Central,Mall,Shopping,4.6
+L308,The Grand Venice Mall,Greater Noida,Uttar Pradesh,Central,Mall,Shopping,4.2
+L309,Wonderla Amusement Park,Bengaluru,Karnataka,Southern,Amusement Park,Entertainment,4.5
+L310,Nandankanan Zoological Park,Bhubaneswar,Odisha,Eastern,Zoo,Wildlife,4.4
+L311,Orion Mall,Bengaluru,Karnataka,Southern,Mall,Shopping,4.5
+L312,Inorbit Mall Cyberabad,Hyderabad,Telangana,Southern,Mall,Shopping,4.5
+L313,Jama Masjid,New Delhi,Delhi,Northern,Mosque,Historical,4.5
+L314,Buddh International Circuit,Greater Noida,Uttar Pradesh,Central,Race Track,Sports,4.6
+L315,Phoenix Palassio,Lucknow,Uttar Pradesh,Central,Mall,Shopping,4.6
+L316,LuLu International Shopping Mall,Kochi,Kerala,Southern,Mall,Shopping,4.6
+L317,Rail Museum,New Delhi,Delhi,Northern,Museum,Cultural,4.4
+L318,Living Root Bridge,Cherrapunji,Meghalaya,North Eastern,Natural Feature,Nature,4.6
+L319,Akshardham,Gandhinagar,Gujarat,Western,Temple,Religious,4.6
+L320,Agra Fort,Agra,Uttar Pradesh,Central,Fort,Historical,4.5
+L321,Madhya Pradesh Tribal Museum,Bhopal,Madhya Pradesh,Central,Museum,Cultural,4.7
+L322,City Palace,Jaipur,Rajasthan,Northern,Palace,Historical,4.4
+L323,Albert Hall Museum,Jaipur,Rajasthan,Northern,Museum,Historical,4.5

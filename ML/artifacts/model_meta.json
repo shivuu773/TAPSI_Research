@@ -1,0 +1,37 @@
+{
+  "model": "XGBoost",
+  "feature_order": [
+    "Rainfall_mm",
+    "Temperature_C",
+    "Humidity_percent",
+    "Landslide_Risk",
+    "Crime_Rate",
+    "Tourist_Density",
+    "Latitude",
+    "Longitude",
+    "Year",
+    "Month",
+    "Location_code"
+  ],
+  "class_coding": {
+    "1": "Safe",
+    "0": "Unsafe"
+  },
+  "seed": 42,
+  "test_size": 0.2,
+  "train_size": 9302,
+  "test_size_rows": 2326,
+  "metrics": {
+    "accuracy": 0.9926913155631987,
+    "acc_ci_low": 0.9883260551477088,
+    "acc_ci_high": 0.9954318106230801,
+    "precision_unsafe": 0.9924050632911392,
+    "recall_unsafe": 0.9932432432432432,
+    "f1_unsafe": 0.9928239763613339,
+    "auc": 0.9997833045392153,
+    "TP": 1176,
+    "FP": 9,
+    "FN": 8,
+    "TN": 1133
+  }
+}

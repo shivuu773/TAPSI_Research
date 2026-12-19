@@ -1,0 +1,65 @@
+\begin{tabular}{lllrrrr}
+\toprule
+setting & model & metric & mean & std & n_folds & n_seeds \\
+\midrule
+stratified_cv (all_11) & RF & f1_unsafe & 0.9850 & 0.0023 & 5.0000 & - \\
+stratified_cv (without_crime) & RF & f1_unsafe & 0.9775 & 0.0013 & 5.0000 & - \\
+stratified_cv (without_crime_id_coords) & RF & f1_unsafe & 0.9532 & 0.0050 & 5.0000 & - \\
+place_group_cv (no_loc_code) & RF & accuracy & 0.9792 & 0.0058 & 5.0000 & - \\
+place_group_cv (no_loc_code) & RF & f1_unsafe & 0.9793 & 0.0058 & 5.0000 & - \\
+place_group_cv (no_loc_code) & XGBoost & accuracy & 0.9885 & 0.0023 & 5.0000 & - \\
+place_group_cv (no_loc_code) & XGBoost & f1_unsafe & 0.9885 & 0.0026 & 5.0000 & - \\
+place_group_cv (no_loc_code) & CatBoost & accuracy & 0.9903 & 0.0030 & 5.0000 & - \\
+place_group_cv (no_loc_code) & CatBoost & f1_unsafe & 0.9902 & 0.0032 & 5.0000 & - \\
+state_group_cv (no_loc_code) & RF & accuracy & 0.9227 & 0.0279 & 5.0000 & - \\
+state_group_cv (no_loc_code) & RF & f1_unsafe & 0.9205 & 0.0194 & 5.0000 & - \\
+state_group_cv (no_loc_code) & XGBoost & accuracy & 0.9501 & 0.0207 & 5.0000 & - \\
+state_group_cv (no_loc_code) & XGBoost & f1_unsafe & 0.9471 & 0.0223 & 5.0000 & - \\
+state_group_cv (no_loc_code) & CatBoost & accuracy & 0.9615 & 0.0162 & 5.0000 & - \\
+state_group_cv (no_loc_code) & CatBoost & f1_unsafe & 0.9595 & 0.0209 & 5.0000 & - \\
+state_group_cv (no_id_coords) & RF & accuracy & 0.9244 & 0.0190 & 5.0000 & - \\
+state_group_cv (no_id_coords) & RF & f1_unsafe & 0.9208 & 0.0154 & 5.0000 & - \\
+state_group_cv (no_id_coords) & XGBoost & accuracy & 0.9544 & 0.0185 & 5.0000 & - \\
+state_group_cv (no_id_coords) & XGBoost & f1_unsafe & 0.9522 & 0.0201 & 5.0000 & - \\
+state_group_cv (no_id_coords) & CatBoost & accuracy & 0.9611 & 0.0164 & 5.0000 & - \\
+state_group_cv (no_id_coords) & CatBoost & f1_unsafe & 0.9587 & 0.0223 & 5.0000 & - \\
+chronological (train 2020-2021, test 2022) & DT & accuracy & 0.8880 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & DT & f1_unsafe & 0.8821 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & DT & auc & 0.8880 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & RF & accuracy & 0.9474 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & RF & f1_unsafe & 0.9442 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & RF & auc & 0.9878 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & SVM & accuracy & 0.8333 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & SVM & f1_unsafe & 0.7976 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & SVM & auc & 0.9444 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & XGBoost & accuracy & 0.9510 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & XGBoost & f1_unsafe & 0.9467 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & XGBoost & auc & 0.9948 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & LightGBM & accuracy & 0.9590 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & LightGBM & f1_unsafe & 0.9560 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & LightGBM & auc & 0.9958 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & CatBoost & accuracy & 0.9647 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & CatBoost & f1_unsafe & 0.9619 & 0.0000 & 1.0000 & - \\
+chronological (train 2020-2021, test 2022) & CatBoost & auc & 0.9965 & 0.0000 & 1.0000 & - \\
+random_split_multi_seed & DT & accuracy & 0.9765 & 0.0017 & - & 5.0000 \\
+random_split_multi_seed & DT & f1_unsafe & 0.9767 & 0.0016 & - & 5.0000 \\
+random_split_multi_seed & RF & accuracy & 0.9852 & 0.0026 & - & 5.0000 \\
+random_split_multi_seed & RF & f1_unsafe & 0.9853 & 0.0027 & - & 5.0000 \\
+random_split_multi_seed & SVM & accuracy & 0.9531 & 0.0078 & - & 5.0000 \\
+random_split_multi_seed & SVM & f1_unsafe & 0.9529 & 0.0087 & - & 5.0000 \\
+random_split_multi_seed & XGBoost & accuracy & 0.9923 & 0.0014 & - & 5.0000 \\
+random_split_multi_seed & XGBoost & f1_unsafe & 0.9924 & 0.0012 & - & 5.0000 \\
+random_split_multi_seed & LightGBM & accuracy & 0.9918 & 0.0014 & - & 5.0000 \\
+random_split_multi_seed & LightGBM & f1_unsafe & 0.9919 & 0.0012 & - & 5.0000 \\
+random_split_multi_seed & CatBoost & accuracy & 0.9937 & 0.0017 & - & 5.0000 \\
+random_split_multi_seed & CatBoost & f1_unsafe & 0.9938 & 0.0016 & - & 5.0000 \\
+baselines (main 80:20 split) & majority_class & accuracy & 0.4910 & 0.0000 & 1.0000 & - \\
+baselines (main 80:20 split) & majority_class & f1_unsafe & 0.0000 & 0.0000 & 1.0000 & - \\
+baselines (main 80:20 split) & oracle_rule (ceiling) & accuracy & 1.0000 & 0.0000 & 1.0000 & - \\
+baselines (main 80:20 split) & oracle_rule (ceiling) & f1_unsafe & 1.0000 & 0.0000 & 1.0000 & - \\
+baselines (main 80:20 split) & logreg_crime_only & accuracy & 0.6866 & 0.0000 & 1.0000 & - \\
+baselines (main 80:20 split) & logreg_crime_only & f1_unsafe & 0.6781 & 0.0000 & 1.0000 & - \\
+baselines (main 80:20 split) & logreg_5_rule_inputs & accuracy & 0.8981 & 0.0000 & 1.0000 & - \\
+baselines (main 80:20 split) & logreg_5_rule_inputs & f1_unsafe & 0.8982 & 0.0000 & 1.0000 & - \\
+\bottomrule
+\end{tabular}

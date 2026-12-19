@@ -1,0 +1,66 @@
+{
+  "generated_at_utc": "2026-12-19T06:49:56.613602+00:00",
+  "files": [
+    {
+      "role": "dataset",
+      "file_name": "TAPSI_final_dataset.csv",
+      "path": "C:\\Users\\SHIVAM YADAV\\OneDrive\\Desktop\\TAPSI_Project\\ML\\data\\processed\\TAPSI_final_dataset.csv",
+      "size_bytes": 1066513,
+      "sha256": "8a0728fd1c265ae5edf96e7c4b34d71ece38c4c8ae3942a212a4d7377f06c1b8",
+      "rows": 11628,
+      "columns": 12,
+      "column_names": [
+        "Location",
+        "Latitude",
+        "Longitude",
+        "Year",
+        "Month",
+        "Rainfall_mm",
+        "Temperature_C",
+        "Humidity_percent",
+        "Landslide_Risk",
+        "Crime_Rate",
+        "Tourist_Density",
+        "Safety_Label"
+      ]
+    },
+    {
+      "role": "seed",
+      "file_name": "seed_locations.csv",
+      "path": "C:\\Users\\SHIVAM YADAV\\OneDrive\\Desktop\\TAPSI_Project\\ML\\data\\external\\seed_locations.csv",
+      "size_bytes": 23571,
+      "sha256": "e08dcd8bb89f84eb2d242b4630d2650c6a52efeb2c6b7afef8745b5cc39d6404",
+      "rows": 323,
+      "columns": 8,
+      "column_names": [
+        "Location_ID",
+        "Location",
+        "City",
+        "State",
+        "Zone",
+        "Place_Type",
+        "Significance",
+        "Review_Rating"
+      ]
+    },
+    {
+      "role": "overrides",
+      "file_name": "location_overrides.csv",
+      "path": "C:\\Users\\SHIVAM YADAV\\OneDrive\\Desktop\\TAPSI_Project\\ML\\data\\external\\location_overrides.csv",
+      "size_bytes": 210,
+      "sha256": "856d9d4728f70b667b8b979e3c78e4171c1cb67c22c0f22ee850a75bac25d5cd",
+      "rows": 4,
+      "columns": 4,
+      "column_names": [
+        "Location",
+        "Latitude",
+        "Longitude",
+        "Location_ID"
+      ]
+    }
+  ],
+  "missing_optional_files": [
+    "state_panel (state_panel_2020_2022.csv)",
+    "disaster_losses (disaster_state_static_2014_2019.csv)"
+  ]
+}

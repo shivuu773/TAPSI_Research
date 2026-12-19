@@ -1,0 +1,25 @@
+label:
+  weights:
+    environment: 0.5
+    crime: 0.375
+    landslide: 0.125
+  environment_weights:
+    rainfall: 0.6
+    humidity: 0.2
+    temperature_deviation: 0.2
+  unsafe_quantile: 0.5
+
+training:
+  test_size: 0.2
+  random_state: 42
+  permutation_repeats: 20
+  seeds: [42, 0, 1, 2, 3]
+
+paths:
+  dataset: data/processed/TAPSI_final_dataset.csv
+  seed: data/external/seed_locations.csv
+  overrides: data/external/location_overrides.csv
+  artifacts: artifacts
+  app_data_dirs:
+    - ../Backend/data
+    - ../Frontend/public/data

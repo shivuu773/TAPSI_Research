@@ -1,0 +1,12 @@
+feature_key,feature,importance
+Crime_Rate,Crime rate,0.27094298298350883
+Rainfall_mm,Rainfall,0.2404042008399974
+Humidity_percent,Humidity,0.12225123016373049
+Landslide_Risk,Landslide risk,0.09015591762404462
+Latitude,Latitude,0.05851340611454381
+Tourist_Density,Tourist density,0.057215096716684254
+Temperature_C,Temperature,0.05101004387541742
+Longitude,Longitude,0.045403514963835795
+Month,Month,0.044392548957640374
+Location_code,Location,0.012623708739160888
+Year,Year,0.007087349021436305
