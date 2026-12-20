@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T06:49:56.613602+00:00",
+  "generated_at_utc": "2026-12-20T03:28:45.151020+00:00",
   "files": [
     {
       "role": "dataset",
@@ -57,10 +57,46 @@
         "Longitude",
         "Location_ID"
       ]
+    },
+    {
+      "role": "state_panel",
+      "file_name": "state_panel_2020_2022.csv",
+      "path": "C:\\Users\\SHIVAM YADAV\\OneDrive\\Desktop\\TAPSI_Project\\ML\\data\\external\\state_panel_2020_2022.csv",
+      "size_bytes": 13561,
+      "sha256": "97918586849ca41279cb52462830ab6f958de172724d697295ed1c9a246ff35c",
+      "rows": 108,
+      "columns": 14,
+      "column_names": [
+        "state",
+        "year",
+        "total_ipc_crimes",
+        "population_2022_proj",
+        "crime_rate_per_100k",
+        "population_basis",
+        "Domestic_Visitors",
+        "Foreign_Visitors",
+        "Total_Visitors",
+        "Is_Estimated",
+        "area_km2",
+        "disaster_lives_lost_FY1415_to_1819",
+        "years_reported",
+        "tourist_density_per_km2"
+      ]
+    },
+    {
+      "role": "disaster_losses",
+      "file_name": "disaster_state_static_2014_2019.csv",
+      "path": "C:\\Users\\SHIVAM YADAV\\OneDrive\\Desktop\\TAPSI_Project\\ML\\data\\external\\disaster_state_static_2014_2019.csv",
+      "size_bytes": 622,
+      "sha256": "d92d7bab6385b945eb785503c5f7bf533a438acd3e1d6e669ffe1bcf7fced5ab",
+      "rows": 31,
+      "columns": 3,
+      "column_names": [
+        "state",
+        "lives_lost_total",
+        "years_reported"
+      ]
     }
   ],
-  "missing_optional_files": [
-    "state_panel (state_panel_2020_2022.csv)",
-    "disaster_losses (disaster_state_static_2014_2019.csv)"
-  ]
+  "missing_optional_files": []
 }
