@@ -12,3 +12,4 @@ Data files that already exist: `ML/data/processed/TAPSI_final_dataset.csv`, `ML/
 `ML/data/external/location_overrides.csv`, and the four JSON files in `Backend/data/` and `Frontend/public/data/`.
 
 Phases: 1 ML core, 2 Backend data API, 3 Backend OTP login, 4 Frontend dashboard, 5 Frontend sign-in, 6 Trust module (optional), 7 Paper checks.
+[TAPSI_SRS_Report.pdf](https://github.com/user-attachments/files/36618452/TAPSI_SRS_Report.pdf)
